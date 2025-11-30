@@ -1,0 +1,8 @@
+path: datasetmuschroom  # your dataset root folder
+
+train: images/train
+val: images/val
+
+names:
+  0: Amanita fulva
+  1: Amanita gemmata
